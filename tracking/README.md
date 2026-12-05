@@ -1,22 +1,24 @@
-# D'AN TRACKING
+# D'AN TRACKING — Supabase edition
 
-A separate first-party analytics dashboard and event receiver. It does not depend on Google Analytics.
+Separate first-party analytics dashboard and event API. This version replaces the earlier Cloudflare draft.
 
-## Components
-- `dashboard/index.html`: separate dashboard UI (currently displays no live data until deployed and connected).
-- `worker/src/index.js`: Cloudflare Worker API.
-- `worker/schema.sql`: D1 schema.
-- `worker/wrangler.toml`: deployment template.
+## Files
+- `dashboard/index.html`: standalone dashboard UI.
+- `supabase/functions/dan-tracking/index.ts`: event receiver and protected summary API.
+- `supabase/schema.sql`: database table and indexes.
 
-## Events
-`page_view`, `service_interest`, `whatsapp_click`, `line_click`, `phone_click`, `directions_click`, `instagram_click`, `generate_lead`.
+## Setup (Supabase Free)
+1. Create a Supabase project.
+2. Open SQL Editor and run `schema.sql`.
+3. Deploy the Edge Function named `dan-tracking`.
+4. Set Edge Function secrets: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, and a long random `DASHBOARD_TOKEN`.
+5. In the dashboard, set API URL to `https://YOUR_PROJECT_REF.supabase.co/functions/v1/dan-tracking` and enter the same dashboard token.
 
-## Deployment required
-1. Create a Cloudflare D1 database named `dan-tracking` and apply `schema.sql`.
-2. Replace the placeholder database_id in wrangler.toml.
-3. Deploy the Worker and set a strong `DASHBOARD_TOKEN` secret.
-4. Configure the dashboard with the deployed Worker URL and token.
-5. Only after explicit owner approval, add the event sender to the website and verify events.
+## API
+- POST `/event` accepts the allow-listed event names in the function.
+- GET `/summary?days=7` returns totals and daily counts; requires `Authorization: Bearer DASHBOARD_TOKEN`.
 
-## Important
-No website files are changed by this setup. No events are collected until the Worker is deployed and the website event sender is separately approved and installed. Protect the dashboard token; do not share it publicly. Free-tier usage limits apply.
+## Important status
+This is source code prepared in an isolated GitHub branch. It is not deployed to Supabase yet and does not collect live visitor events. The website's event sender has deliberately NOT been installed or changed. That requires a separate explicit approval after the Supabase project is ready.
+
+Do not expose the Supabase service-role key in the browser. The dashboard token is only for read access to the summary endpoint. Free-tier quotas and inactivity policies apply; check current Supabase plan limits before relying on it for production.
