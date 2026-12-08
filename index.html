@@ -60,6 +60,37 @@ footer{padding:70px 0}.foot{display:flex;justify-content:space-between;align-ite
   .social{font-size:12px}
 }
 
+
+/* D'AN CHROME / CYBER GRID REDESIGN PREVIEW */
+:root{--bg:#070707;--fg:#f4f1e8;--muted:#aaa;--line:#8e3039;--chrome:#ddd}
+html,body{background:#070707;color:#f4f1e8}
+body{background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(245,70,82,.17) 32px),repeating-linear-gradient(90deg,transparent 0 31px,rgba(245,70,82,.12) 32px);background-attachment:fixed}
+.wrap{max-width:1600px}
+nav{background:rgba(5,5,5,.9);border-color:#9d3d45;color:#eee}
+.brand,.footbrand{font-family:Georgia,serif;color:#eee;text-shadow:0 1px 0 #fff,0 3px 4px #777,0 7px 12px #111}
+.links a{color:#eee}
+.hero{border-color:#9d3d45;background:linear-gradient(180deg,rgba(0,0,0,.82),rgba(0,0,0,.94))}
+.hero-copy{padding-left:4vw}
+h1{color:#eee;text-shadow:0 2px 1px #fff,0 6px 12px #666,0 12px 30px #000}
+.stroke{-webkit-text-stroke:1px #eee;color:transparent}
+.hero-text,.copy,.details,.social,.eyebrow,.label{color:#c7c3bd}
+.hero-img{min-height:700px}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 45%,rgba(210,45,58,.18));pointer-events:none}
+.cta{background:#f3f0e8;color:#090909;box-shadow:0 0 18px rgba(255,255,255,.25)}
+section{border-color:#86343c}
+.tile,.map-link-panel,.info{background:#101010;border-color:#8e3039}
+.tag{background:#eee;color:#111}
+.service{border-color:#73323a;color:#eee}
+.mapbtn{border-color:#eee;color:#eee}
+.address{color:#eee}
+footer{border-color:#86343c}
+.social a{color:#eee}
+@media(max-width:800px){.hero-copy{padding-left:0}.hero-img{min-height:55vh}nav{height:64px}.links{gap:10px}}
+.social-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.social-links a{display:inline-flex;align-items:center;justify-content:center;border:1px solid #aaa;padding:13px 16px;color:#fff;font-size:11px;font-weight:900;letter-spacing:1px}
+.social-links a.primary{background:#f3f0e8;color:#080808;border-color:#f3f0e8}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X04Y6YP8SB"></script>
@@ -207,13 +238,13 @@ footer{padding:70px 0}.foot{display:flex;justify-content:space-between;align-ite
 <body>
 <div class="wrap"><nav><a class="brand" href="#top">D’AN</a><div class="links"><a href="#tattoo">TATTOO</a><a href="#barber">BARBER</a><a href="#studio">STUDIO</a><a href="#contact">BOOK</a></div></nav></div>
 <main id="top">
-<div class="wrap"><section class="hero"><div class="hero-copy"><div><div class="eyebrow">BANGKOK · THAILAND · NEAR KHAO SAN ROAD</div><h1>TATTOO<br><span class="stroke">BARBER</span></h1></div><div><div class="hero-text">Custom tattoos. Sharp cuts. A tattoo & barber studio in the heart of Bangkok.</div><a class="cta" href="https://wa.me/66969659964">BOOK VIA WHATSAPP →</a></div></div><div class="hero-img"><img src="assets/shop-front.jpeg" alt="D’AN Tattoo & Barber storefront"></div></section></div>
+<div class="wrap"><section class="hero"><div class="hero-copy"><div><div class="eyebrow">BANGKOK · THAILAND · NEAR KHAO SAN ROAD</div><h1>TATTOO<br><span class="stroke">BARBER</span></h1></div><div><div class="hero-text">Custom tattoos. Sharp cuts. A tattoo & barber studio in the heart of Bangkok.</div><div class="hero-actions"><a class="cta" href="https://wa.me/66969659964">BOOK VIA WHATSAPP →</a><a class="cta" href="https://www.google.com/maps/dir/?api=1&destination=18+Thanon+Tanao%2C+Talat+Yot%2C+Phra+Nakhon%2C+Bangkok+10200+Thailand">GET DIRECTIONS ↗</a></div></div></div><div class="hero-img"><img src="assets/shop-front.jpeg" alt="D’AN Tattoo & Barber storefront"></div></section></div>
 <div class="wrap"><section id="studio"><div class="label">01 / THE STUDIO</div><div class="intro-grid"><h2 class="big">TATTOO + BARBER.<br>ONE PLACE.</h2><div class="copy">D’AN Tattoo & Barber is a tattoo shop and barber studio in Bangkok, near Khao San Road and Banglamphu. We create custom tattoos, fine line, black and grey, color, geometric and traditional tattoos, plus fresh barber cuts. Walk-ins are welcome, or contact us to book a tattoo consultation.</div></div></section>
 <section id="tattoo"><div class="label">02 / TATTOO</div><div class="masonry"><div class="tile tall"><img src="assets/tattoo-01.jpeg" alt="Buddha tattoo by D’AN Tattoo & Barber Bangkok"><span class="tag">BLACK & GREY</span></div><div class="tile tall"><img src="assets/tattoo-02.jpeg" alt="Color tattoo by D’AN Tattoo & Barber Bangkok"><span class="tag">COLOR</span></div><div class="tile tall"><img src="assets/tattoo-03.jpeg" alt="Fine line shoulder tattoo by D’AN Tattoo & Barber Bangkok"><span class="tag">FINE LINE</span></div><div class="tile tall"><img src="assets/tattoo-04.jpeg" alt="Geometric tattoo by D’AN Tattoo & Barber Bangkok"><span class="tag">GEOMETRIC</span></div><div class="tile tall"><img src="assets/tattoo-05.jpeg" alt="Traditional tiger tattoo by D’AN Tattoo & Barber Bangkok"><span class="tag">TRADITIONAL</span></div><div class="tile tall"><img src="assets/tattoo-06.jpeg" alt="Custom tattoo session at D’AN Tattoo & Barber Bangkok"><span class="tag">CUSTOM</span></div></div></section>
 <section id="barber"><div class="label">03 / BARBER</div><div class="barber-grid"><div class="pic large"><img src="assets/hair-01.jpeg" alt="Barber haircut at D’AN Tattoo & Barber Bangkok"></div><div class="pic"><img src="assets/hair-02.jpeg" alt="Barber haircut at D’AN Tattoo & Barber Bangkok"></div><div class="pic"><img src="assets/hair-03.jpeg" alt="Barber haircut at D’AN Tattoo & Barber Bangkok"></div></div><div class="masonry" style="margin-top:14px"><div class="tile tall"><img src="assets/hair-04.jpeg" alt="Barber haircut at D’AN Tattoo & Barber Bangkok"></div><div class="tile tall"><img src="assets/hair-05.jpeg" alt="Barber haircut at D’AN Tattoo & Barber Bangkok"></div><div class="tile tall"><img src="assets/hair-06.jpeg" alt="Barber haircut at D’AN Tattoo & Barber Bangkok"></div></div></section>
 <section><div class="label">04 / SERVICES</div><div class="services"><div class="service">TATTOO<small>CUSTOM TATTOOS · FINE LINE · BLACK & GREY · WALK-INS</small></div><div class="service">BARBER<small>HAIRCUTS · FADE · BEARD · 12:00–20:00</small></div><div class="service">CUSTOM DESIGN<small>TATTOO CONSULTATION · BRING YOUR IDEA</small></div><div class="service">WALK-INS<small>SUBJECT TO AVAILABILITY</small></div></div></section>
-<section id="contact"><div class="label">05 / FIND D’AN</div><div class="location"><div class="map map-link-panel"><div class="address">FIND D’AN<br>ON GOOGLE MAPS.</div><p class="copy">Tap below to open the shop location in Google Maps.</p><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tattoo%20%26%20Barber%20D%E2%80%99An%2C%20Bangkok" target="_blank" rel="noopener">OPEN IN GOOGLE MAPS ↗</a></div><div class="info"><div><div class="address">NEAR KHAO SAN ROAD.<br>BANGKOK.</div><p class="copy">D’AN Tattoo & Barber is located on Thanon Tanao in the Banglamphu area, close to Khao San Road.</p></div><div class="details"><div class="hours"><b>TATTOO</b> — 11:00–01:00</div><div><b>BARBER</b> — 12:00–20:00</div><br><div>WhatsApp: <a href="https://wa.me/66969659964">+66 96 965 9964</a></div><div>Instagram: <a href="https://www.instagram.com/d_an.studio/">@d_an.studio</a></div></div></div></div></section>
+<section id="contact"><div class="label">05 / FIND D’AN</div><div class="location"><div class="map map-link-panel"><div class="address">FIND D’AN<br>ON GOOGLE MAPS.</div><p class="copy">Tap below to open the shop location in Google Maps.</p><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&query=Tattoo%20%26%20Barber%20D%E2%80%99An%2C%20Bangkok" target="_blank" rel="noopener">OPEN IN GOOGLE MAPS ↗</a></div><div class="info"><div><div class="address">NEAR KHAO SAN ROAD.<br>BANGKOK.</div><p class="copy">D’AN Tattoo & Barber is located on Thanon Tanao in the Banglamphu area, close to Khao San Road.</p></div><div class="details"><div class="hours"><b>TATTOO</b> — 11:00–01:00</div><div><b>BARBER</b> — 12:00–20:00</div><br><div>WhatsApp: <a href="https://wa.me/66969659964">+66 96 965 9964</a></div><div>Instagram: <a href="https://www.instagram.com/d_an.studio/">@d_an.studio</a></div><div>Facebook: <a href="https://www.facebook.com/share/1Fg3A534Ga/?mibextid=wwXIfr">D’AN Facebook</a></div></div></div></div></section>
 <section><div class="label">06 / INSIDE D’AN</div><div class="masonry"><div class="tile land"><img src="assets/tattoo-session.jpeg" alt="Tattoo session at D’AN"></div><div class="tile land"><img src="assets/team.jpeg" alt="Customers at D’AN"></div><div class="tile land"><img src="assets/barber-shop.jpeg" alt="Barber area at D’AN"></div><div class="tile land"><img src="assets/chrome-display.jpeg" alt="D’AN studio detail"></div></div></section></div>
 </main>
-<div class="wrap"><footer><div class="foot"><div class="footbrand">D’AN</div><div class="social">TATTOO / BARBER<br>BANGKOK, THAILAND<br><a href="https://www.instagram.com/d_an.studio/">INSTAGRAM</a> · <a href="https://wa.me/66969659964">WHATSAPP</a></div></div></footer></div>
+<div class="wrap"><footer><div class="foot"><div class="footbrand">D’AN</div><div class="social">TATTOO / BARBER<br>BANGKOK, THAILAND<br><div class="social-links"><a href="https://wa.me/66969659964" class="primary">WHATSAPP</a><a href="https://www.instagram.com/d_an.studio/">INSTAGRAM</a><a href="https://www.facebook.com/share/1Fg3A534Ga/?mibextid=wwXIfr">FACEBOOK</a><a href="https://www.google.com/maps/dir/?api=1&destination=18+Thanon+Tanao%2C+Talat+Yot%2C+Phra+Nakhon%2C+Bangkok+10200+Thailand">GOOGLE MAPS</a></div></div></div></footer></div>
 </body></html>
