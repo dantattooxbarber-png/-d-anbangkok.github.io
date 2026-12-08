@@ -157,12 +157,12 @@ footer{border-color:#126fff}
 .brand-word,.hero-wordmark h1,.footbrand{font-family:'UnifrakturMaguntia',Georgia,serif;font-style:normal;letter-spacing:0;font-weight:400}
 .brand-word-img{width:108px;height:55px;object-fit:contain;filter:drop-shadow(0 0 7px #087cff)}
 .brand-lockup:after{content:"TATTOO & BARBER";display:block;position:absolute;left:2px;bottom:0;font:700 8px Arial,sans-serif;letter-spacing:2.4px;color:#f4f8ff}
-.brand-star{width:24px;height:24px;color:#eaf3ff;filter:drop-shadow(0 0 5px #1685ff)}
+.brand-star{width:24px;height:24px;object-fit:contain;filter:brightness(0) invert(1) drop-shadow(0 0 5px #1685ff)}
 .hero-wordmark{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,24px)}
 .hero-logo{width:clamp(240px,48vw,590px);height:auto;max-height:390px;object-fit:contain;filter:drop-shadow(0 0 18px #087cff);margin:22px 0 0}
-.hero-star{width:clamp(30px,4vw,58px);height:clamp(30px,4vw,58px);color:#eaf3ff;filter:drop-shadow(0 0 8px #1685ff);margin-top:22px;flex:none}
+.hero-star{width:clamp(30px,4vw,58px);height:clamp(30px,4vw,58px);object-fit:contain;filter:brightness(0) invert(1) drop-shadow(0 0 8px #1685ff);margin-top:22px;flex:none}
 .footbrand{display:flex;align-items:center;gap:15px;font-size:76px;color:#f7faff;text-shadow:0 1px 0 #fff,0 4px 2px #8198b8,0 10px 22px #087cff}.footer-logo{width:125px;height:95px;object-fit:contain;filter:drop-shadow(0 0 8px #087cff)}
-.footer-star{width:35px;height:35px;color:#eaf3ff;filter:drop-shadow(0 0 7px #1685ff)}
+.footer-star{width:35px;height:35px;object-fit:contain;filter:brightness(0) invert(1) drop-shadow(0 0 7px #1685ff)}
 @media(max-width:800px){
  .brand-word-img{width:86px;height:46px}.brand-lockup:after{font-size:7px;letter-spacing:1.7px}
  .brand-star{width:18px;height:18px}.hero-logo{width:min(78vw,390px);max-height:270px}
@@ -316,14 +316,14 @@ footer{border-color:#126fff}
 
 <body>
 <div class="wrap">
-<nav><a class="brand brand-lockup" href="#top"><img class="brand-word-img" src="assets/dan-wordmark.svg" alt="D’An"><svg class="brand-star" viewBox="0 0 100 100" aria-label="D’AN star emblem"><path d="M50 2 C53 30 58 40 98 50 C58 60 53 70 50 98 C47 70 42 60 2 50 C42 40 47 30 50 2Z M50 25 C53 42 58 47 75 50 C58 53 53 58 50 75 C47 58 42 53 25 50 C42 47 47 42 50 25Z" fill="currentColor" fill-rule="evenodd"/></svg></a><div class="links"><a href="#top">HOME</a><a href="#tattoo">TATTOO</a><a href="#barber">BARBER</a><a href="#gallery">GALLERY</a><a href="#studio">ABOUT</a><a href="#contact">CONTACT</a></div></nav>
+<nav><a class="brand brand-lockup" href="#top"><img class="brand-word-img" src="assets/dan-wordmark.svg" alt="D’An"><img class="brand-star secondary-emblem" src="assets/dan-emblem.svg" alt="D’AN secondary emblem"></a><div class="links"><a href="#top">HOME</a><a href="#tattoo">TATTOO</a><a href="#barber">BARBER</a><a href="#gallery">GALLERY</a><a href="#studio">ABOUT</a><a href="#contact">CONTACT</a></div></nav>
 </div>
 <main id="top">
 <div class="wrap">
 <section class="hero">
 <div class="hero-copy"><div>
 <div class="eyebrow">BANGKOK · THAILAND · NEAR KHAO SAN ROAD</div>
-<div class="hero-wordmark"><svg class="hero-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 C53 30 58 40 98 50 C58 60 53 70 50 98 C47 70 42 60 2 50 C42 40 47 30 50 2Z M50 25 C53 42 58 47 75 50 C58 53 53 58 50 75 C47 58 42 53 25 50 C42 47 47 42 50 25Z" fill="currentColor" fill-rule="evenodd"/></svg><img class="hero-logo" src="assets/dan-wordmark.svg" alt="D’An"></div><div class="hero-text">TATTOO &amp; BARBER</div>
+<div class="hero-wordmark"><img class="hero-star secondary-emblem" src="assets/dan-emblem.svg" alt=""><img class="hero-logo" src="assets/dan-wordmark.svg" alt="D’An"></div><div class="hero-text">TATTOO &amp; BARBER</div>
 <div class="hero-text" style="letter-spacing:2px;font-size:12px;margin-top:16px">CUSTOM TATTOO · HAIRCUT · BEARD TRIM · STYLING</div>
 </div></div>
 <div class="hero-actions">
@@ -346,5 +346,5 @@ footer{border-color:#126fff}
 <section id="gallery"><div class="label">✦ INSIDE THE STUDIO ✦</div><div class="masonry"><div class="tile land"><img src="assets/tattoo-session.jpeg" alt="Tattoo session at D’AN"></div><div class="tile land"><img src="assets/team.jpeg" alt="D’AN team"></div><div class="tile land"><img src="assets/barber-shop.jpeg" alt="D’AN barber shop"></div><div class="tile land"><img src="assets/chrome-display.jpeg" alt="D’AN studio detail"></div></div></section>
 <section id="contact"><div class="label">✦ VISIT OUR SHOP ✦</div><div class="location"><div class="map-link-panel"><div class="address">VISIT<br>OUR SHOP</div><p class="copy">Near Khao San Road, Bangkok, Thailand.</p><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&amp;query=Tattoo%20%26%20Barber%20D%E2%80%99An%2C%20Bangkok" target="_blank" rel="noopener">OPEN GOOGLE MAPS ↗</a></div><div class="info"><div><div class="address">D’AN<br>TATTOO &amp; BARBER</div><p class="copy">BANGKOK · THAILAND · NEAR KHAO SAN ROAD</p></div><div class="details"><div><b>TATTOO</b> — 11:00 AM–1:00 AM</div><div><b>BARBER</b> — 12:00 PM–8:00 PM</div><br><div>WhatsApp: <a href="https://wa.me/66969659964">+66 96 965 9964</a></div><div>Instagram: <a href="https://www.instagram.com/d_an.studio/">@d_an.studio</a></div><div>Facebook: <a href="https://www.facebook.com/share/1Fg3A534Ga/?mibextid=wwXIfr">D’AN Facebook</a></div></div></div></div></section>
 </div></main>
-<div class="wrap"><footer><div class="foot"><div class="footbrand"><img class="footer-logo" src="assets/dan-wordmark.svg" alt="D’An"> <svg class="footer-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 C53 30 58 40 98 50 C58 60 53 70 50 98 C47 70 42 60 2 50 C42 40 47 30 50 2Z M50 25 C53 42 58 47 75 50 C58 53 53 58 50 75 C47 58 42 53 25 50 C42 47 47 42 50 25Z" fill="currentColor" fill-rule="evenodd"/></svg></div><div class="social">TATTOO / BARBER / BANGKOK / KHAO SAN ROAD<div class="social-links"><a href="https://www.instagram.com/d_an.studio/">INSTAGRAM</a><a href="https://www.facebook.com/share/1Fg3A534Ga/?mibextid=wwXIfr">FACEBOOK</a><a href="https://wa.me/66969659964">WHATSAPP</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tattoo%20%26%20Barber%20D%E2%80%99An%2C%20Bangkok">MAPS</a></div></div></div></footer></div>
+<div class="wrap"><footer><div class="foot"><div class="footbrand"><img class="footer-logo" src="assets/dan-wordmark.svg" alt="D’An"> <img class="footer-star secondary-emblem" src="assets/dan-emblem.svg" alt=""></div><div class="social">TATTOO / BARBER / BANGKOK / KHAO SAN ROAD<div class="social-links"><a href="https://www.instagram.com/d_an.studio/">INSTAGRAM</a><a href="https://www.facebook.com/share/1Fg3A534Ga/?mibextid=wwXIfr">FACEBOOK</a><a href="https://wa.me/66969659964">WHATSAPP</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tattoo%20%26%20Barber%20D%E2%80%99An%2C%20Bangkok">MAPS</a></div></div></div></footer></div>
 </body></html>
