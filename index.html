@@ -148,6 +148,25 @@ footer{border-color:#126fff}
  .map{min-height:250px}.info{min-height:370px}.foot{display:block}.footbrand{font-size:60px}.social{text-align:left;margin-top:18px}
 }
 
+
+/* Approved D'An brand system: wordmark primary, four-point star secondary */
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
+.brand-lockup{display:flex;align-items:center;gap:9px;text-decoration:none}
+.brand-word,.hero-wordmark h1,.footbrand{font-family:'UnifrakturMaguntia',Georgia,serif;font-style:normal;letter-spacing:0}
+.brand-word{font-size:45px;line-height:.9}
+.brand-lockup:after{content:"TATTOO & BARBER";display:block;position:absolute;margin-top:51px;margin-left:2px;font:700 9px Arial,sans-serif;letter-spacing:2.4px;color:#f4f8ff}
+.brand-star{width:24px;height:24px;color:#eaf3ff;filter:drop-shadow(0 0 5px #1685ff)}
+.hero-wordmark{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2vw,24px)}
+.hero-wordmark h1{font-size:clamp(92px,17vw,210px);line-height:.9;margin:22px 0 0}
+.hero-star{width:clamp(35px,6vw,78px);height:clamp(35px,6vw,78px);color:#eaf3ff;filter:drop-shadow(0 0 8px #1685ff);margin-top:22px}
+.footbrand{display:flex;align-items:center;gap:15px;font-size:76px}
+.footer-star{width:35px;height:35px;color:#eaf3ff;filter:drop-shadow(0 0 7px #1685ff)}
+@media(max-width:800px){
+ .brand-word{font-size:34px}.brand-lockup:after{margin-top:42px;font-size:7px;letter-spacing:1.7px}
+ .brand-star{width:18px;height:18px}.hero-wordmark h1{font-size:clamp(82px,21vw,140px)}
+ .hero-star{width:34px;height:34px}.footbrand{font-size:60px}.footer-star{width:27px;height:27px}
+}
+
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-X04Y6YP8SB"></script>
@@ -295,14 +314,14 @@ footer{border-color:#126fff}
 
 <body>
 <div class="wrap">
-<nav><a class="brand" href="#top">D’AN</a><div class="links"><a href="#top">HOME</a><a href="#tattoo">TATTOO</a><a href="#barber">BARBER</a><a href="#gallery">GALLERY</a><a href="#studio">ABOUT</a><a href="#contact">CONTACT</a></div></nav>
+<nav><a class="brand brand-lockup" href="#top"><span class="brand-word">D’An</span><svg class="brand-star" viewBox="0 0 100 100" aria-label="D’AN star emblem"><path d="M50 2 C53 30 58 40 98 50 C58 60 53 70 50 98 C47 70 42 60 2 50 C42 40 47 30 50 2Z M50 25 C53 42 58 47 75 50 C58 53 53 58 50 75 C47 58 42 53 25 50 C42 47 47 42 50 25Z" fill="currentColor" fill-rule="evenodd"/></svg></a><div class="links"><a href="#top">HOME</a><a href="#tattoo">TATTOO</a><a href="#barber">BARBER</a><a href="#gallery">GALLERY</a><a href="#studio">ABOUT</a><a href="#contact">CONTACT</a></div></nav>
 </div>
 <main id="top">
 <div class="wrap">
 <section class="hero">
 <div class="hero-copy"><div>
 <div class="eyebrow">BANGKOK · THAILAND · NEAR KHAO SAN ROAD</div>
-<h1>D’AN</h1><div class="hero-text">TATTOO &amp; BARBER</div>
+<div class="hero-wordmark"><svg class="hero-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 C53 30 58 40 98 50 C58 60 53 70 50 98 C47 70 42 60 2 50 C42 40 47 30 50 2Z M50 25 C53 42 58 47 75 50 C58 53 53 58 50 75 C47 58 42 53 25 50 C42 47 47 42 50 25Z" fill="currentColor" fill-rule="evenodd"/></svg><h1>D’An</h1></div><div class="hero-text">TATTOO &amp; BARBER</div>
 <div class="hero-text" style="letter-spacing:2px;font-size:12px;margin-top:16px">CUSTOM TATTOO · HAIRCUT · BEARD TRIM · STYLING</div>
 </div></div>
 <div class="hero-actions">
@@ -325,5 +344,5 @@ footer{border-color:#126fff}
 <section id="gallery"><div class="label">✦ INSIDE THE STUDIO ✦</div><div class="masonry"><div class="tile land"><img src="assets/tattoo-session.jpeg" alt="Tattoo session at D’AN"></div><div class="tile land"><img src="assets/team.jpeg" alt="D’AN team"></div><div class="tile land"><img src="assets/barber-shop.jpeg" alt="D’AN barber shop"></div><div class="tile land"><img src="assets/chrome-display.jpeg" alt="D’AN studio detail"></div></div></section>
 <section id="contact"><div class="label">✦ VISIT OUR SHOP ✦</div><div class="location"><div class="map-link-panel"><div class="address">VISIT<br>OUR SHOP</div><p class="copy">Near Khao San Road, Bangkok, Thailand.</p><a class="mapbtn" href="https://www.google.com/maps/search/?api=1&amp;query=Tattoo%20%26%20Barber%20D%E2%80%99An%2C%20Bangkok" target="_blank" rel="noopener">OPEN GOOGLE MAPS ↗</a></div><div class="info"><div><div class="address">D’AN<br>TATTOO &amp; BARBER</div><p class="copy">BANGKOK · THAILAND · NEAR KHAO SAN ROAD</p></div><div class="details"><div><b>TATTOO</b> — 11:00 AM–1:00 AM</div><div><b>BARBER</b> — 12:00 PM–8:00 PM</div><br><div>WhatsApp: <a href="https://wa.me/66969659964">+66 96 965 9964</a></div><div>Instagram: <a href="https://www.instagram.com/d_an.studio/">@d_an.studio</a></div><div>Facebook: <a href="https://www.facebook.com/share/1Fg3A534Ga/?mibextid=wwXIfr">D’AN Facebook</a></div></div></div></div></section>
 </div></main>
-<div class="wrap"><footer><div class="foot"><div class="footbrand">D’AN</div><div class="social">TATTOO / BARBER / BANGKOK / KHAO SAN ROAD<div class="social-links"><a href="https://www.instagram.com/d_an.studio/">INSTAGRAM</a><a href="https://www.facebook.com/share/1Fg3A534Ga/?mibextid=wwXIfr">FACEBOOK</a><a href="https://wa.me/66969659964">WHATSAPP</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tattoo%20%26%20Barber%20D%E2%80%99An%2C%20Bangkok">MAPS</a></div></div></div></footer></div>
+<div class="wrap"><footer><div class="foot"><div class="footbrand">D’An <svg class="footer-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 C53 30 58 40 98 50 C58 60 53 70 50 98 C47 70 42 60 2 50 C42 40 47 30 50 2Z M50 25 C53 42 58 47 75 50 C58 53 53 58 50 75 C47 58 42 53 25 50 C42 47 47 42 50 25Z" fill="currentColor" fill-rule="evenodd"/></svg></div><div class="social">TATTOO / BARBER / BANGKOK / KHAO SAN ROAD<div class="social-links"><a href="https://www.instagram.com/d_an.studio/">INSTAGRAM</a><a href="https://www.facebook.com/share/1Fg3A534Ga/?mibextid=wwXIfr">FACEBOOK</a><a href="https://wa.me/66969659964">WHATSAPP</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tattoo%20%26%20Barber%20D%E2%80%99An%2C%20Bangkok">MAPS</a></div></div></div></footer></div>
 </body></html>
